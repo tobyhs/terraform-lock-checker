@@ -1,6 +1,6 @@
 module github.com/tobyhs/terraform-lock-checker
 
-go 1.25.0
+go 1.27.5
 
 require github.com/hashicorp/hcl/v2 v2.20.1
 

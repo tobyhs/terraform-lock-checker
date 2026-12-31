@@ -1,4 +1,4 @@
-FROM golang:1.22.3-alpine3.20 AS builder
+FROM golang:1.27.5-alpine3.25 AS builder
 
 WORKDIR /usr/src/app
 
@@ -10,7 +10,7 @@ COPY main.go ./
 RUN go build
 
 
-FROM alpine:3.20
+FROM alpine:3.25
 
 COPY --from=builder /usr/src/app/terraform-lock-checker /usr/local/bin/
 
